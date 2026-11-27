@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Keyshift
+GenericName=AI Sign-in Switcher
+Comment=Switch Claude Code and Codex between your subscription and API keys
+Exec=@BINDIR@/keyshift
+Icon=io.github.SilkePilon.Keyshift
+Terminal=false
+Categories=GTK;GNOME;Utility;
+Keywords=claude;codex;anthropic;openai;api;key;subscription;login;
+StartupNotify=true
+SingleMainWindow=true

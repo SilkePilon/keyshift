@@ -1,0 +1,32 @@
+[package]
+name = "keyshift"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.89"
+description = "Switch Claude Code and Codex between subscription and API keys"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/SilkePilon/keyshift"
+authors = ["Silke Pilon"]
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.9", features = ["v1_8"] }
+gtk = { package = "gtk4", version = "0.11", features = ["v4_20"] }
+oo7 = { version = "0.7", default-features = false, features = ["async-std", "native_crypto"] }
+futures-lite = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+toml_edit = "0.25"
+anyhow = "1"
+sha2 = "0.11"
+ureq = "3"
+async-channel = "2"
+
+[profile.release]
+opt-level = 3
+lto = "fat"
+codegen-units = 1
+strip = true
+panic = "abort"
+
+[build-dependencies]
+glib-build-tools = "0.22"

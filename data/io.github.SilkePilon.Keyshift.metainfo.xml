@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.SilkePilon.Keyshift</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+  <name>Keyshift</name>
+  <summary>Switch Claude Code and Codex between subscription and API keys</summary>
+  <description>
+    <p>Keyshift flips Claude Code and the Codex CLI between your subscription sign-in and any number of API keys.</p>
+    <ul>
+      <li>Keys are kept in your login keyring</li>
+      <li>Optional custom endpoints for gateways and proxies</li>
+      <li>Top bar menu for one-click switching</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.SilkePilon.Keyshift.desktop</launchable>
+  <developer id="io.github.silkepilon"><name>Silke Pilon</name></developer>
+  <url type="homepage">https://github.com/SilkePilon/keyshift</url>
+  <url type="bugtracker">https://github.com/SilkePilon/keyshift/issues</url>
+  <content_rating type="oars-1.1"/>
+  <requires><display_length compare="ge">360</display_length></requires>
+  <supports><control>keyboard</control><control>pointing</control><control>touch</control></supports>
+  <releases><release version="1.0.0" date="2026-11-27"/></releases>
+</component>

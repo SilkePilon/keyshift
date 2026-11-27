@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <!-- GtkApplication adds <base path>/icons to the icon theme automatically. -->
+  <gresource prefix="/io/github/SilkePilon/Keyshift/icons/scalable/actions">
+    <file preprocess="xml-stripblanks" alias="keyshift-claude-symbolic.svg">icons/symbolic/keyshift-claude-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="keyshift-codex-symbolic.svg">icons/symbolic/keyshift-codex-symbolic.svg</file>
+  </gresource>
+</gresources>

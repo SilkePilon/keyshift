@@ -1,0 +1,15 @@
+{
+  "uuid": "keyshift@silkepilon.github.io",
+  "name": "Keyshift",
+  "description": "Switch Claude Code and Codex between your subscription and API keys from the top bar.",
+  "shell-version": [
+    "46",
+    "47",
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "version-name": "1.0",
+  "url": "https://github.com/SilkePilon/keyshift"
+}

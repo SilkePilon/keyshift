@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#62a0ea"/>
+      <stop offset="1" stop-color="#3584e4"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1a5fb4"/>
+      <stop offset="0.5" stop-color="#1c71d8"/>
+      <stop offset="1" stop-color="#1a5fb4"/>
+    </linearGradient>
+    <linearGradient id="knobside" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c0bfbc"/>
+      <stop offset="0.5" stop-color="#deddda"/>
+      <stop offset="1" stop-color="#c0bfbc"/>
+    </linearGradient>
+  </defs>
+  <!-- track: depth + face -->
+  <rect x="8" y="40" width="112" height="60" rx="30" fill="url(#side)"/>
+  <rect x="8" y="32" width="112" height="60" rx="30" fill="url(#face)"/>
+  <!-- inner recess -->
+  <rect x="16" y="40" width="96" height="44" rx="22" fill="#1c71d8" opacity="0.35"/>
+  <!-- key blade (sits in the recess) -->
+  <g fill="#f6f5f4">
+    <rect x="26" y="57" width="52" height="10" rx="3"/>
+    <rect x="30" y="64" width="7" height="11" rx="2"/>
+    <rect x="42" y="64" width="7" height="8" rx="2"/>
+  </g>
+  <g fill="#deddda">
+    <rect x="26" y="64" width="52" height="3"/>
+  </g>
+  <!-- knob = key bow -->
+  <circle cx="90" cy="66" r="24" fill="url(#knobside)"/>
+  <circle cx="90" cy="62" r="24" fill="#ffffff"/>
+  <circle cx="90" cy="62" r="24" fill="#f6f5f4" opacity="0.6"/>
+  <circle cx="90" cy="62" r="8" fill="#1a5fb4"/>
+  <circle cx="90" cy="64" r="6.5" fill="#3584e4" opacity="0.45"/>
+</svg>

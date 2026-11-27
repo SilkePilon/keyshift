@@ -1,0 +1,101 @@
+/* ── Panel ─────────────────────────────────────────────────────────── */
+
+/* Compact like the icons in the system indicator group. */
+#panel .panel-button.keyshift-button {
+  -natural-hpadding: 8px;
+  -minimum-hpadding: 6px;
+}
+#panel .panel-button.keyshift-button .keyshift-icon {
+  padding: 0;
+  margin: 0;
+}
+
+.ks-panel { spacing: 10px; }
+.ks-panel-tool { spacing: 6px; }
+.ks-panel-logo { icon-size: 14px; }
+.ks-panel-key { icon-size: 14px; color: -st-accent-color; }
+.ks-panel-bars { spacing: 3px; }
+
+/* Two slim stacked bars: session on top, weekly below. */
+.ks-pbar {
+  width: 30px;
+  height: 4px;
+  border-radius: 2px;
+  background-color: rgba(255, 255, 255, 0.22);
+}
+.ks-pbar-fill {
+  height: 4px;
+  border-radius: 2px;
+  background-color: #ffffff;
+}
+.ks-pbar-fill.warning { background-color: #f8e45c; }
+.ks-pbar-fill.critical { background-color: #ff7b63; }
+
+.ks-panel-money { font-weight: bold; font-feature-settings: "tnum"; }
+
+/* ── Menu ──────────────────────────────────────────────────────────── */
+
+.ks-menu { min-width: 340px; }
+
+.ks-item { padding: 3px 6px; }
+.ks-item:hover, .ks-item:focus, .ks-item:active { background-color: transparent; }
+
+/* Quick Settings–style tile. */
+.ks-card {
+  spacing: 6px;
+  padding: 12px 14px;
+  border-radius: 16px;
+  background-color: rgba(127, 127, 127, 0.12);
+}
+
+.ks-card-head { spacing: 8px; }
+.ks-card-logo { icon-size: 18px; }
+.ks-card-title { font-weight: bold; }
+
+/* Neutral status chip. */
+.ks-chip {
+  font-size: 0.85em;
+  font-weight: bold;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background-color: rgba(127, 127, 127, 0.18);
+}
+
+.ks-meter { spacing: 10px; padding-top: 4px; }
+.ks-meter-name { min-width: 64px; }
+.ks-meter-pct {
+  min-width: 40px;
+  text-align: right;
+  font-weight: bold;
+  font-feature-settings: "tnum";
+}
+
+.ks-mbar {
+  height: 6px;
+  min-width: 120px;
+  border-radius: 3px;
+  background-color: rgba(127, 127, 127, 0.25);
+}
+.ks-mbar-fill {
+  height: 6px;
+  border-radius: 3px;
+  background-color: -st-accent-color;
+}
+.ks-mbar-fill.good { background-color: #2ec27e; }
+.ks-mbar-fill.warning { background-color: #e5a50a; }
+.ks-mbar-fill.critical { background-color: #e01b24; }
+
+.ks-money { font-weight: bold; font-feature-settings: "tnum"; }
+
+.ks-sub { font-size: 0.85em; color: rgba(127, 127, 127, 1); }
+.ks-faint { color: rgba(127, 127, 127, 0.8); }
+.ks-indent { padding-left: 74px; }
+.ks-wrap { max-width: 300px; }
+.ks-alert { font-weight: bold; color: #e66100; }
+
+.ks-logo { }
+.ks-detail {
+  color: rgba(127, 127, 127, 1);
+  font-size: 0.9em;
+  padding-left: 12px;
+}
