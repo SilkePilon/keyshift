@@ -44,10 +44,7 @@ fn frankfurter() -> Result<Fx> {
 
 /// ECB publishes EUR-based rates: `currency='USD' rate='1.0957'`.
 fn ecb() -> Result<Fx> {
-    let mut resp = ureq::get("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml")
-        .call()
-        .context("contacting www.ecb.europa.eu")?;
-    let xml = resp.body_mut().read_to_string()?;
+    let xml = http::get_text("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml")?;
     let attr = |key: &str, after: &str| -> Option<String> {
         let start = xml.find(after)? + after.len();
         let rest = &xml[start..];

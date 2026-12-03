@@ -18,7 +18,11 @@ serde_json = { version = "1", features = ["preserve_order"] }
 toml_edit = "0.25"
 anyhow = "1"
 sha2 = "0.11"
-ureq = "3"
+# TLS: rustls with the aws-lc-rs provider (not ring) so HTTPS negotiates the
+# hybrid post-quantum key exchange X25519MLKEM768. `rustls-no-provider` keeps
+# ring out of the build; the provider is set explicitly in src/http.rs.
+ureq = { version = "3.5", default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots", "gzip"] }
+rustls = { version = "0.23.46", default-features = false, features = ["aws-lc-rs", "prefer-post-quantum", "std", "tls12", "logging"] }
 async-channel = "2"
 
 [profile.release]
